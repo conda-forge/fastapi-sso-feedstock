@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "0.23.0"
+  version: "0.26.0"
 
 package:
   name: fastapi-sso
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/f/fastapi-sso/fastapi_sso-${{ version }}.tar.gz
-  sha256: be2858b30603a6337ad59aba82049099f5536ebc1eb41b036ad498a95f06ce29
+  sha256: 058f6dc40a1bc3dc79d1ae0bcfe3eabb7d4390fed239085efffa3b6897e1046e
 
 build:
   number: 0
